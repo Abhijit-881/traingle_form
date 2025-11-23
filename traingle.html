@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Triangle Area</title>
+</head>
+<body>
+
+  <h3>Triangle Area Calculator</h3>
+
+  <input id="b" type="number" placeholder="Base"><br><br>
+  <input id="h" type="number" placeholder="Height"><br><br>
+
+  <button onclick="area()">Calculate</button>
+
+  <p id="a"></p>
+
+  <script>
+    function area() {
+      const b = +document.getElementById('b').value;
+      const h = +document.getElementById('h').value;
+
+      document.getElementById('a').textContent = 'Area = ' + (0.5 * b * h);
+    }
+  </script>
+
+</body>
+</html>
